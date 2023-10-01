@@ -3,7 +3,7 @@
 ### Step 1: Build a JAR File
 
 1. Navigate to the directory of root project folder `cd shipping-api`. 
-2. Open a terminal or command prompt and run the following command to build a Docker image:
+2. Open a terminal or command prompt and run the following command to build a JAR file:
 `mvn clean package`
 
 ### Step 2: Build a Docker Image
