@@ -32,3 +32,10 @@ Before you begin, ensure you have met the following requirements:
 
 ###  Step 4: Access Swagger UI
 Open a web browser and go to the following URL: [http://localhost:8080/swagger-ui/index.html](http://localhost:8080/swagger-ui/index.html)
+
+###  Step 5: Authentication
+
+This API requires an API key to access certain endpoints. Please include your API key in the request header as follows:
+
+- **Header**: `X-Api-Key`
+- **Value**: `Ky4OZCyLwVVMrSbhuBRr5xtgxubeP59o`
