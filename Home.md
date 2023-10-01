@@ -12,19 +12,15 @@ Before you begin, ensure you have met the following requirements:
 
 ### Step 1: Build a JAR File
 
-1. Open a terminal or command prompt and navigate to the directory of root project folder `cd shipping-api`. 
-2. Run the following command to build a JAR file:
-* For Maven: 
+* Open a terminal or command prompt and navigate to the directory of root project folder `cd shipping-api`. 
+* Run the following command to build a JAR file:
   ```bash 
-  mvn clean package
-* For Gradle: 
-  ```bash 
-  gradle clean build
+  mvn clean package spring-boot:repackage
 
 ### Step 2: Build a Docker Image
 
-1. Navigate to the directory containing Dockerfile `cd shipping-api`. 
-2. Run the following command to build a Docker image:
+* Navigate to the directory containing Dockerfile `cd shipping-api`. 
+* Run the following command to build a Docker image:
    ```bash 
    docker build -t shipping-api .
 
