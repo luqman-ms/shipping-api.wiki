@@ -30,7 +30,7 @@ Before you begin, ensure you have met the following requirements:
 
 ### Step 3: Run a Docker Container
 
-After building the Docker image, run a Docker container from it using the following command:
+* After building the Docker image, run a Docker container from it using the following command:
   ```bash 
   docker run -p 8080:8080 shipping-api
 
