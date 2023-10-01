@@ -8,7 +8,7 @@
 
 ### Step 2: Build a Docker Image
 
-1. Open a terminal or command prompt and navigate to the directory containing Dockerfile `cd shipping-api`. 
+1. Navigate to the directory containing Dockerfile `cd shipping-api`. 
 2. Run the following command to build a Docker image:
 `docker build -t shipping-api .`
 
