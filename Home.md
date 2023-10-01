@@ -12,4 +12,4 @@ After building the Docker image, run a Docker container from it using the follow
 `docker run -p 8080:8080 shipping-api`
 
 ###  Step 3: Access Swagger UI
-Open a web browser and go to the following URL: `http://localhost:8080/swagger-ui/index.html`
+Open a web browser and go to the following URL: [http://localhost:8080/swagger-ui/index.html](http://localhost:8080/swagger-ui/index.html)
